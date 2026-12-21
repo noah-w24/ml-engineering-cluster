@@ -1,7 +1,7 @@
 fastapi==0.168.3
 uvicorn==0.58.0
 boto3==1.45.5
-mlflow==3.18.2
+mlflow==3.19.0
 scikit-learn==1.10.0
 pandas==2.3.3 #2.3.3
 python-multipart
